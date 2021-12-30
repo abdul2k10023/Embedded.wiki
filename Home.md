@@ -1,0 +1,30 @@
+++Welcome to the Embedded-C-C-Projects wiki!
+
+# Creating simple Blinky project for STM32 if you are using Eclipse for Embedded C/C++
+
+This repository is for installing the tools required for the ARM based MCUs, like STM32 or Atmel. Follow the steps one by one.
+
+**This document assumes you have Linux with Eclipse for Embedded C/C++ installed on it already**
+
+## Dependencies
+
+1. Install the build essential tools for ARM on linux (make, makefile,etc) 
+    `$ sudo apt update    $sudo apt install build-essential`
+
+2. Install the dependencies next using the link
+
+https://eclipse-embed-cdt.github.io/plugins/prerequisites/
+
+3. Follow the steps next in the link below:
+
+https://eclipse-embed-cdt.github.io/tutorials/blinky-arm/
+
+**Remarks**
+
+If you don`t know how to 
+
+## Other Links for Guidance:
+
+1. What are makefiles and how to read and create them
+
+https://www.shawndsilva.com/blog/embedded%20systems/Makefiles-for-Embedded-Systems.html
