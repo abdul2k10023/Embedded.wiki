@@ -24,8 +24,15 @@ https://eclipse-embed-cdt.github.io/tutorials/blinky-arm/
 
 **Remarks**
 
-If you don`t know how to 
-
+If you don`t know how to install the java. Try to check the latest version and install It:
+```
+$sudo apt-get update
+$sudo apt search open-jdk
+```
+try to install the latest version `java-17-openjdk`
+```
+$sudo apt install openjdk-17-jdk -y
+```
 ## Other Links for Guidance:
 
 1. What are makefiles and how to read and create them
