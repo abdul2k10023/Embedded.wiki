@@ -35,11 +35,20 @@ Make sure you have an St-link debugger or alternatively you are using an evaluat
 
 https://eclipse-embed-cdt.github.io/tutorials/blinky-arm/
 
-**4. For Atmel MCUs**
+**4. Flashing the code using Openocd:**
+
+If you followed step 1, Openocd is installed. NowCreate asymbolic link to the execuatble.
+```
+$ sudo ln -s .local/xPacks/@xpack-dev-tools/openocd/0.11.0-2.1/.content/bin/openocd /bin
+``` 
+
+**5. For Atmel MCUs**
 
 Make sure you have an Atmel ICE debugger. 
 
 For Atmel MCUs you have to install the Atmel ICE debug tool `edbg` or opensource `OpenOCD` would also suffice.
+
+*
 
 ## Other Links for Guidance:
 
