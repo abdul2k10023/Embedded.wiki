@@ -8,13 +8,13 @@ This repository is for installing the tools required for the ARM based MCUs, lik
 
 ## Dependencies
 
-1. Install the build essential tools for ARM on linux (make, makefile,etc):
+**1. Install the build essential tools for ARM on linux (make, makefile,etc):**
 ```
 $ sudo apt update
 $ sudo apt install build-essential
 ```
 
-2. Install the dependencies next using the link
+**2. Install the dependencies next using the link**
 
 https://eclipse-embed-cdt.github.io/plugins/prerequisites/
 
@@ -29,7 +29,7 @@ try to install the latest version `java-17-openjdk`
 ```
 $sudo apt install openjdk-17-jdk -y
 ```
-3. Follow the steps next in the link below:
+**3. Follow the steps next in the link below:**
 
 https://eclipse-embed-cdt.github.io/tutorials/blinky-arm/
 
