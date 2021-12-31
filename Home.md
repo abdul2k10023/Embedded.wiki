@@ -31,8 +31,15 @@ $sudo apt install openjdk-17-jdk -y
 ```
 **3. To start your first stm32 based project follow the steps next in the link below:**
 
+Make sure you have an St-link debugger or alternatively you are using an evaluation board with an on-board debugger.
+
 https://eclipse-embed-cdt.github.io/tutorials/blinky-arm/
 
+**4. For Atmel MCUs**
+
+Make sure you have an Atmel ICE debugger. 
+
+For Atmel MCUs you have to install the Atmel ICE debug tool `edbg` or opensource `OpenOCD` would also suffice.
 
 ## Other Links for Guidance:
 
