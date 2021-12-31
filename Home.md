@@ -9,9 +9,8 @@ This repository is for installing the tools required for the ARM based MCUs, lik
 ## Dependencies
 
 1. Install the build essential tools for ARM on linux (make, makefile,etc)
-     `$ sudo apt update`  
-and then
-    `$ sudo apt install build-essential`
+     ```$ sudo apt update  
+        $ sudo apt install build-essential ```
 
 2. Install the dependencies next using the link
 
