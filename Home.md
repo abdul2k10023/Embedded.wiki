@@ -41,6 +41,20 @@ If you followed step 1, Openocd is installed. NowCreate asymbolic link to the ex
 ```
 $ sudo ln -s .local/xPacks/@xpack-dev-tools/openocd/0.11.0-2.1/.content/bin/openocd /bin
 ``` 
+let's allow unprivileged users to run OpenOCD by adding some udev rules in a file called stlink.rules.
+```
+sudo touch /etc/udev/rules.d/stlink.rules
+```
+Add the following lines into the file `/etc/udev/rules.d/stlink.rules` which we just created in the line above:
+```
+KERNEL=="tty[A-Z]*[0-9]", MODE="0666"
+SUBSYSTEM=="usb", ATTRS{idVendor}=="0483", MODE="0666"
+```
+then for establishing a connection with the board, find your board file by navigating to `~/.local/xPacks/@xpack-dev-tools/openocd/0.11.0-2.1/.content/scripts/board`
+```
+openocd -f board/YOURBOARD.cfg
+```
+
 
 **5. For Atmel MCUs**
 
