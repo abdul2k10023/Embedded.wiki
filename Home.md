@@ -18,9 +18,9 @@ $ sudo apt install build-essential
 
 https://eclipse-embed-cdt.github.io/plugins/prerequisites/
 
-**Remarks**
+    **Remarks**
 
-If you don`t know how to install the java. Try to check the latest version and install It:
+    If you don`t know how to install the java. Try to check the latest version and install It:
 ```
 $sudo apt-get update
 $sudo apt search open-jdk
@@ -29,7 +29,7 @@ try to install the latest version `java-17-openjdk`
 ```
 $sudo apt install openjdk-17-jdk -y
 ```
-**3. Follow the steps next in the link below:**
+**3. To start your first stm32 based project follow the steps next in the link below:**
 
 https://eclipse-embed-cdt.github.io/tutorials/blinky-arm/
 
