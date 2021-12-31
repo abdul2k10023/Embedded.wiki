@@ -54,7 +54,14 @@ then for establishing a connection with the board, find your board file by navig
 ```
 openocd -f board/YOURBOARD.cfg
 ```
-
+Now connect to the OpenOCD server `$ telnet localhost 4444` and upload the program with the following commands: 
+```
+init
+reset init
+halt
+flash write_image erase myprogram.elf
+exit
+```
 
 **5. For Atmel MCUs**
 
