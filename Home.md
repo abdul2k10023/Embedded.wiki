@@ -18,10 +18,6 @@ $ sudo apt install build-essential
 
 https://eclipse-embed-cdt.github.io/plugins/prerequisites/
 
-3. Follow the steps next in the link below:
-
-https://eclipse-embed-cdt.github.io/tutorials/blinky-arm/
-
 **Remarks**
 
 If you don`t know how to install the java. Try to check the latest version and install It:
@@ -33,6 +29,11 @@ try to install the latest version `java-17-openjdk`
 ```
 $sudo apt install openjdk-17-jdk -y
 ```
+3. Follow the steps next in the link below:
+
+https://eclipse-embed-cdt.github.io/tutorials/blinky-arm/
+
+
 ## Other Links for Guidance:
 
 1. What are makefiles and how to read and create them
