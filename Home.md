@@ -18,9 +18,8 @@ $ sudo apt install build-essential
 
 https://eclipse-embed-cdt.github.io/plugins/prerequisites/
 
-    **Remarks**
-
-    If you don`t know how to install the java. Try to check the latest version and install It:
+    **Remarks: If you don`t know how to install the java. Try to check the latest version and install It**
+    
 ```
 $sudo apt-get update
 $sudo apt search open-jdk
