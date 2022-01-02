@@ -63,11 +63,7 @@ exit
 
 **5. For Atmel MCUs**
 
-Make sure you have an Atmel ICE debugger. 
-
-For Atmel MCUs you have to install the Atmel ICE debug tool `edbg` or opensource `OpenOCD` would also suffice.
-
-*
+**STEPS WILL BE UPLOADED SOON**
 
 ## Other Links for Guidance:
 
