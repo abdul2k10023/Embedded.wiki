@@ -61,9 +61,7 @@ flash write_image erase myprogram.elf
 exit
 ```
 
-**5. For Atmel MCUs**
-
-**STEPS WILL BE UPLOADED SOON**
+**5. For Atmel MCUs (STEPS WILL BE UPLOADED SOON)**
 
 ## Other Links for Guidance:
 
