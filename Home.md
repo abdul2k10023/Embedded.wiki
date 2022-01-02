@@ -67,6 +67,6 @@ exit
 
 **
 
-(https://www.shawndsilva.com/blog/embedded%20systems/Makefiles-for-Embedded-Systems.html)[What are makefiles and how to read and create them]
+1. [What are makefiles and how to read and create them](https://www.shawndsilva.com/blog/embedded%20systems/Makefiles-for-Embedded-Systems.html)
 
- https://projects.eclipse.org/projects/iot.embed-cdt
+2. [What is Eclipse for Embedded](https://projects.eclipse.org/projects/iot.embed-cdt)
