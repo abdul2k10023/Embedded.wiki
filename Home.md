@@ -65,8 +65,6 @@ exit
 
 ## Other Links for Guidance:
 
-**
-
 1. [What are makefiles and how to read and create them](https://www.shawndsilva.com/blog/embedded%20systems/Makefiles-for-Embedded-Systems.html)
 
 2. [What is Eclipse for Embedded](https://projects.eclipse.org/projects/iot.embed-cdt)
