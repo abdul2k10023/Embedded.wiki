@@ -61,6 +61,7 @@ flash write_image erase myprogram.elf
 exit
 ```
 **5. For creating the project using stm32cubel0**
+
 [[Follow this link..|Using STM32Cubelo package for Easy templates]]
 
 
