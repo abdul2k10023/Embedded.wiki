@@ -61,7 +61,7 @@ flash write_image erase myprogram.elf
 exit
 ```
 **5. For creating the project using stm32cubel0**
-[[|Using STM32Cubelo package for Easy templates]]
+[[Follow this link..|Using STM32Cubelo package for Easy templates]]
 
 
 **For Atmel MCUs (STEPS WILL BE UPLOADED SOON)**
