@@ -62,7 +62,7 @@ exit
 ```
 **5. For creating the project using stm32cubel0**
 
-[Follow this link]()
+[Follow this link](Using STM32Cubelo package for Easy templates)
 
 **For Atmel MCUs (STEPS WILL BE UPLOADED SOON)**
 
